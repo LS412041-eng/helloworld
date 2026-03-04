@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #fff5e1 0%, #ffdfd3 100%);
+    font-family: 'Segoe UI', 'Microsoft JhengHei', sans-serif;
+    color: #5d4037;
+}
+
+/* 溫潤的卡片設計 */
+.card {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 3rem;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    backdrop-filter: blur(10px);
+    max-width: 400px;
+    width: 90%;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    animation: floating 3s ease-in-out infinite;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin: 10px 0;
+    transition: opacity 0.5s ease;
+}
+
+p {
+    font-size: 1.1rem;
+    opacity: 0.8;
+}
+
+/* 下拉選單樣式 */
+select {
+    margin-top: 2rem;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: 2px solid #ffccbc;
+    background: white;
+    color: #5d4037;
+    cursor: pointer;
+    outline: none;
+    font-size: 1rem;
+}
+
+/* 微動畫 */
+@keyframes floating {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
